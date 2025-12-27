@@ -1,0 +1,149 @@
+/* src/App.css */
+
+body {
+  margin: 0;
+  font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f8fafc; 
+  color: #1e293b; 
+}
+
+/* Container Utama */
+.container {
+  max-width: 1000px;
+  margin: 5px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+/* Header & Typography */
+h1 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #334155;
+  margin-top: 30px;
+}
+
+/* Form Input Section */
+form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  background: #f1f5f9;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+input, select {
+  padding: 10px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s;
+  flex: 1; 
+  min-width: 150px;
+}
+
+input:focus, select:focus {
+  border-color: #3b82f6; 
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* Buttons */
+button {
+  padding: 10px 20px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+button.logout-btn {
+  background-color: #ef4444; 
+}
+
+/* Table Design */
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-top: 20px;
+}
+
+th {
+  background-color: #f8fafc;
+  color: #64748b;
+  font-weight: 600;
+  font-size: 13px;
+  text-transform: uppercase;
+  padding: 12px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+td {
+  padding: 16px 12px;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 14px;
+}
+
+tr:hover {
+  background-color: #fdfdfd;
+}
+
+/* Custom Dropdown & Notes inside Table */
+.status-dropdown {
+  background-color: #eef2ff;
+  color: #4338ca;
+  border: 1px solid #c7d2fe;
+  font-weight: 500;
+}
+
+.note-input-cell {
+  width: 90%;
+  color: #64748b;
+  font-style: italic;
+}
+
+/* Responsif buat HP (?) */
+@media (max-width: 600px) {
+  form {
+    flex-direction: column;
+  }
+}
+
+.stat-card {
+  background: white;
+  padding: 15px 25px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  flex: 1;
+  text-align: center;
+  font-size: 14px;
+}
+.stat-card strong {
+  display: block;
+  font-size: 20px;
+  margin-top: 5px;
+}

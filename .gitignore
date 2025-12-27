@@ -1,0 +1,15 @@
+# Backend
+job-tracker-backend/venv/
+job-tracker-backend/__pycache__/
+job-tracker-backend/.env
+job-tracker-backend/db.sqlite3
+job-tracker-backend/node_modules/
+
+# Frontend
+job-tracker-frontend/node_modules/
+job-tracker-frontend/.env
+job-tracker-frontend/dist/
+
+# General
+.DS_Store
+.env
